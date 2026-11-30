@@ -1,0 +1,25 @@
+# The Heritage Café
+
+> The Heritage Café (also called Heritage Café, The Heritage Restro on Zomato) is a sit-down café and restaurant at Suddhowala Chowk, Chakrata Road, Suddhowala, Dehradun, Uttarakhand, India. It has terrace, garden and indoor seating, a 86-dish veg and non-veg menu (₹10–₹300), and delivery through Zomato.
+
+## Key facts
+- Name: The Heritage Café
+- Address: Suddhowala Chowk, Chakrata Road, Suddhowala, Dehradun, Uttarakhand, India
+- Phone / WhatsApp: +91 80770 24848 (+918077024848)
+- Seating: open-air terrace, garden, bright indoor hall with wooden ceiling, glass-walled lounge with sofas
+- Food: all-day breakfast, starters, veg and non-veg main course, breads, rice, biryani, Chinese, fried rice, momos, accompaniments, drinks
+- Online ordering: Zomato (https://zomato.onelink.me/xqzv/nxme0s91)
+- Map: https://www.google.com/maps/search/?api=1&query=The+Heritage+Cafe+Suddhowala+Chowk+Chakrata+Road+Dehradun
+- FSSAI Lic. No.: 22621029000229
+- Prices are in Indian rupees and subject to confirmation with the café.
+
+## Pages
+- [Home](https://yourdomain.com/): overview, photos, menu highlights, FAQ
+- [Menu and prices](https://yourdomain.com/menu.html): all 86 dishes with prices, veg / non-veg marked
+- [About](https://yourdomain.com/about.html): seating areas – terrace, garden, hall, lounge
+- [Gallery](https://yourdomain.com/gallery.html): photos of the café
+- [Contact and location](https://yourdomain.com/contact.html): phone, WhatsApp, address, map, Zomato
+
+## Optional
+- [Full menu as plain text](https://yourdomain.com/llms-full.txt)
+- [Sitemap](https://yourdomain.com/sitemap.xml)
