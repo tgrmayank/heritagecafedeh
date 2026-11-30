@@ -6,11 +6,11 @@
     <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
-    <image:image><image:loc>https://yourdomain.com/images/hero.jpg</image:loc><image:title>The Heritage Café entrance at night, Suddhowala Chowk, Chakrata Road</image:title></image:image>
-    <image:image><image:loc>https://yourdomain.com/images/hall.jpg</image:loc><image:title>Window hall with wooden ceiling and garden views at The Heritage Café, Dehradun</image:title></image:image>
-    <image:image><image:loc>https://yourdomain.com/images/mural.jpg</image:loc><image:title>Dining room with a painted mural at The Heritage Café</image:title></image:image>
-    <image:image><image:loc>https://yourdomain.com/images/lounge.jpg</image:loc><image:title>Lounge with blue sofas and glass walls at The Heritage Café</image:title></image:image>
-    <image:image><image:loc>https://yourdomain.com/images/garden.jpg</image:loc><image:title>Garden seating with string lights at The Heritage Café</image:title></image:image>
+    <image:image><image:loc>https://yourdomain.com/images/hero.webp</image:loc><image:title>The Heritage Café entrance at night, Suddhowala Chowk, Chakrata Road</image:title></image:image>
+    <image:image><image:loc>https://yourdomain.com/images/hall.webp</image:loc><image:title>Window hall with wooden ceiling and garden views at The Heritage Café, Dehradun</image:title></image:image>
+    <image:image><image:loc>https://yourdomain.com/images/mural.webp</image:loc><image:title>Dining room with a painted mural at The Heritage Café</image:title></image:image>
+    <image:image><image:loc>https://yourdomain.com/images/lounge.webp</image:loc><image:title>Lounge with blue sofas and glass walls at The Heritage Café</image:title></image:image>
+    <image:image><image:loc>https://yourdomain.com/images/garden.webp</image:loc><image:title>Garden seating with string lights at The Heritage Café</image:title></image:image>
   </url>
   <url>
     <loc>https://yourdomain.com/menu.html</loc>
@@ -25,7 +25,7 @@
     <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <image:image><image:loc>https://yourdomain.com/images/lounge.jpg</image:loc><image:title>Lounge with blue sofas and glass walls at The Heritage Café</image:title></image:image>
+    <image:image><image:loc>https://yourdomain.com/images/lounge.webp</image:loc><image:title>Lounge with blue sofas and glass walls at The Heritage Café</image:title></image:image>
   </url>
   <url>
     <loc>https://yourdomain.com/gallery.html</loc>
@@ -33,13 +33,13 @@
     <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
-    <image:image><image:loc>https://yourdomain.com/images/terrace.jpg</image:loc><image:title>Terrace tables under hanging lamps at The Heritage Café, Dehradun</image:title></image:image>
-    <image:image><image:loc>https://yourdomain.com/images/hero.jpg</image:loc><image:title>The Heritage Café entrance at night, Suddhowala Chowk, Chakrata Road</image:title></image:image>
-    <image:image><image:loc>https://yourdomain.com/images/garden.jpg</image:loc><image:title>Garden seating with string lights at The Heritage Café</image:title></image:image>
-    <image:image><image:loc>https://yourdomain.com/images/mural.jpg</image:loc><image:title>Dining room with a painted mural at The Heritage Café</image:title></image:image>
-    <image:image><image:loc>https://yourdomain.com/images/hall.jpg</image:loc><image:title>Window hall with wooden ceiling and garden views at The Heritage Café, Dehradun</image:title></image:image>
-    <image:image><image:loc>https://yourdomain.com/images/dining.jpg</image:loc><image:title>Bright hall with a yellow paper lantern at The Heritage Café</image:title></image:image>
-    <image:image><image:loc>https://yourdomain.com/images/lounge.jpg</image:loc><image:title>Lounge with blue sofas and glass walls at The Heritage Café</image:title></image:image>
+    <image:image><image:loc>https://yourdomain.com/images/terrace.webp</image:loc><image:title>Terrace tables under hanging lamps at The Heritage Café, Dehradun</image:title></image:image>
+    <image:image><image:loc>https://yourdomain.com/images/hero.webp</image:loc><image:title>The Heritage Café entrance at night, Suddhowala Chowk, Chakrata Road</image:title></image:image>
+    <image:image><image:loc>https://yourdomain.com/images/garden.webp</image:loc><image:title>Garden seating with string lights at The Heritage Café</image:title></image:image>
+    <image:image><image:loc>https://yourdomain.com/images/mural.webp</image:loc><image:title>Dining room with a painted mural at The Heritage Café</image:title></image:image>
+    <image:image><image:loc>https://yourdomain.com/images/hall.webp</image:loc><image:title>Window hall with wooden ceiling and garden views at The Heritage Café, Dehradun</image:title></image:image>
+    <image:image><image:loc>https://yourdomain.com/images/dining.webp</image:loc><image:title>Bright hall with a yellow paper lantern at The Heritage Café</image:title></image:image>
+    <image:image><image:loc>https://yourdomain.com/images/lounge.webp</image:loc><image:title>Lounge with blue sofas and glass walls at The Heritage Café</image:title></image:image>
   </url>
   <url>
     <loc>https://yourdomain.com/contact.html</loc>
