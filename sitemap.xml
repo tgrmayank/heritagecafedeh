@@ -1,49 +1,44 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://heritagecafedeh.vercel.app/</loc>
-    <xhtml:link rel="alternate" hreflang="en-IN" href="https://heritagecafedeh.vercel.app/"/>
     <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
-    <image:image><image:loc>https://heritagecafedeh.vercel.app/images/hero.webp</image:loc><image:title>The Heritage Café entrance at night, Suddhowala Chowk, Chakrata Road</image:title></image:image>
-    <image:image><image:loc>https://heritagecafedeh.vercel.app/images/hall.webp</image:loc><image:title>Window hall with wooden ceiling and garden views at The Heritage Café, Dehradun</image:title></image:image>
-    <image:image><image:loc>https://heritagecafedeh.vercel.app/images/mural.webp</image:loc><image:title>Dining room with a painted mural at The Heritage Café</image:title></image:image>
-    <image:image><image:loc>https://heritagecafedeh.vercel.app/images/lounge.webp</image:loc><image:title>Lounge with blue sofas and glass walls at The Heritage Café</image:title></image:image>
-    <image:image><image:loc>https://heritagecafedeh.vercel.app/images/garden.webp</image:loc><image:title>Garden seating with string lights at The Heritage Café</image:title></image:image>
+    <image:image><image:loc>https://heritagecafedeh.vercel.app/images/hero.webp</image:loc></image:image>
+    <image:image><image:loc>https://heritagecafedeh.vercel.app/images/hall.webp</image:loc></image:image>
+    <image:image><image:loc>https://heritagecafedeh.vercel.app/images/mural.webp</image:loc></image:image>
+    <image:image><image:loc>https://heritagecafedeh.vercel.app/images/lounge.webp</image:loc></image:image>
+    <image:image><image:loc>https://heritagecafedeh.vercel.app/images/garden.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://heritagecafedeh.vercel.app/menu.html</loc>
-    <xhtml:link rel="alternate" hreflang="en-IN" href="https://heritagecafedeh.vercel.app/menu.html"/>
     <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://heritagecafedeh.vercel.app/about.html</loc>
-    <xhtml:link rel="alternate" hreflang="en-IN" href="https://heritagecafedeh.vercel.app/about.html"/>
     <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <image:image><image:loc>https://heritagecafedeh.vercel.app/images/lounge.webp</image:loc><image:title>Lounge with blue sofas and glass walls at The Heritage Café</image:title></image:image>
+    <image:image><image:loc>https://heritagecafedeh.vercel.app/images/lounge.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://heritagecafedeh.vercel.app/gallery.html</loc>
-    <xhtml:link rel="alternate" hreflang="en-IN" href="https://heritagecafedeh.vercel.app/gallery.html"/>
     <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
-    <image:image><image:loc>https://heritagecafedeh.vercel.app/images/terrace.webp</image:loc><image:title>Terrace tables under hanging lamps at The Heritage Café, Dehradun</image:title></image:image>
-    <image:image><image:loc>https://heritagecafedeh.vercel.app/images/hero.webp</image:loc><image:title>The Heritage Café entrance at night, Suddhowala Chowk, Chakrata Road</image:title></image:image>
-    <image:image><image:loc>https://heritagecafedeh.vercel.app/images/garden.webp</image:loc><image:title>Garden seating with string lights at The Heritage Café</image:title></image:image>
-    <image:image><image:loc>https://heritagecafedeh.vercel.app/images/mural.webp</image:loc><image:title>Dining room with a painted mural at The Heritage Café</image:title></image:image>
-    <image:image><image:loc>https://heritagecafedeh.vercel.app/images/hall.webp</image:loc><image:title>Window hall with wooden ceiling and garden views at The Heritage Café, Dehradun</image:title></image:image>
-    <image:image><image:loc>https://heritagecafedeh.vercel.app/images/dining.webp</image:loc><image:title>Bright hall with a yellow paper lantern at The Heritage Café</image:title></image:image>
-    <image:image><image:loc>https://heritagecafedeh.vercel.app/images/lounge.webp</image:loc><image:title>Lounge with blue sofas and glass walls at The Heritage Café</image:title></image:image>
+    <image:image><image:loc>https://heritagecafedeh.vercel.app/images/terrace.webp</image:loc></image:image>
+    <image:image><image:loc>https://heritagecafedeh.vercel.app/images/hero.webp</image:loc></image:image>
+    <image:image><image:loc>https://heritagecafedeh.vercel.app/images/garden.webp</image:loc></image:image>
+    <image:image><image:loc>https://heritagecafedeh.vercel.app/images/mural.webp</image:loc></image:image>
+    <image:image><image:loc>https://heritagecafedeh.vercel.app/images/hall.webp</image:loc></image:image>
+    <image:image><image:loc>https://heritagecafedeh.vercel.app/images/dining.webp</image:loc></image:image>
+    <image:image><image:loc>https://heritagecafedeh.vercel.app/images/lounge.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://heritagecafedeh.vercel.app/contact.html</loc>
-    <xhtml:link rel="alternate" hreflang="en-IN" href="https://heritagecafedeh.vercel.app/contact.html"/>
     <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
