@@ -14,12 +14,12 @@
 - Prices are in Indian rupees and subject to confirmation with the café.
 
 ## Pages
-- [Home](https://yourdomain.com/): overview, photos, menu highlights, FAQ
-- [Menu and prices](https://yourdomain.com/menu.html): all 86 dishes with prices, veg / non-veg marked
-- [About](https://yourdomain.com/about.html): seating areas – terrace, garden, hall, lounge
-- [Gallery](https://yourdomain.com/gallery.html): photos of the café
-- [Contact and location](https://yourdomain.com/contact.html): phone, WhatsApp, address, map, Zomato
+- [Home](https://heritagecafedeh.vercel.app/): overview, photos, menu highlights, FAQ
+- [Menu and prices](https://heritagecafedeh.vercel.app/menu.html): all 86 dishes with prices, veg / non-veg marked
+- [About](https://heritagecafedeh.vercel.app/about.html): seating areas – terrace, garden, hall, lounge
+- [Gallery](https://heritagecafedeh.vercel.app/gallery.html): photos of the café
+- [Contact and location](https://heritagecafedeh.vercel.app/contact.html): phone, WhatsApp, address, map, Zomato
 
 ## Optional
-- [Full menu as plain text](https://yourdomain.com/llms-full.txt)
-- [Sitemap](https://yourdomain.com/sitemap.xml)
+- [Full menu as plain text](https://heritagecafedeh.vercel.app/llms-full.txt)
+- [Sitemap](https://heritagecafedeh.vercel.app/sitemap.xml)

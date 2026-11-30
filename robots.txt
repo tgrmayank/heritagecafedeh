@@ -61,6 +61,6 @@ Allow: /
 User-agent: cohere-ai
 Allow: /
 
-Sitemap: https://yourdomain.com/sitemap.xml
+Sitemap: https://heritagecafedeh.vercel.app/sitemap.xml
 
-# LLM-friendly summary of the site: https://yourdomain.com/llms.txt
+# LLM-friendly summary of the site: https://heritagecafedeh.vercel.app/llms.txt
